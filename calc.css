@@ -1,0 +1,60 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+/* body{ */
+    /* text-align: center;
+} */
+h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size: 5rem;
+}
+
+.boxes{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: white;
+
+
+}
+ 
+ 
+
+.container{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1vmin;
+}
+input{
+     height: 12vmin;
+    width: 51vmin;
+    border: solid;
+    color: black;
+    font-size: 2rem;
+    text-align-last: auto;
+}
+#b1,#b2,#b3,#box17{
+    background-color: rgba(255, 255, 255, 0.135);
+    color: black;
+
+}
+#b4,#b8,#box12,#box16,#box20{
+    background-color: orange;
+    color: black;
+}
+.box{
+    height: 12vmin;
+    width: 12vmin;
+   background-color: aqua;
+   border: none ;
+   font-size: 2rem;
+   box-shadow: 0 0 1rem rgb(7, 52, 108);
+   
+}
